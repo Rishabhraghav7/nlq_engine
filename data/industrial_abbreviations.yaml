@@ -1,0 +1,190 @@
+schema_version: 1
+abbreviations:
+  actual:
+  - act
+  average:
+  - avg
+  - ave
+  - avrg
+  - avge
+  - mean
+  bobbin:
+  - bobin
+  - bobbn
+  - bobbing
+  - bobbinng
+  bobbin motor:
+  - bm
+  breaks:
+  - brk
+  - breakage
+  calculated:
+  - calc
+  card feed motor:
+  - cfm
+  chute motor:
+  - chm
+  cl motor:
+  - clm
+  coiler motor:
+  - com
+  consumption:
+  - cons
+  - consumed
+  conversion:
+  - conv
+  conveyor motor:
+  - cnm
+  count:
+  - cnt
+  current:
+  - curr
+  cylinder motor:
+  - cm
+  delivery:
+  - dly
+  - del
+  delivery motor:
+  - dlm
+  diameter:
+  - dia
+  doffer motor:
+  - dm
+  drafting:
+  - dr
+  efficiency:
+  - eff
+  - effi
+  - effic
+  - efficency
+  end breaks:
+  - eb
+  end breaks per 100 spindle hours:
+  - ebhsh
+  flyer motor:
+  - fm
+  frequency:
+  - freq
+  hank:
+  - hnk
+  - hanks
+  heat sink:
+  - hs
+  high speed drive motor:
+  - hsdm
+  hour:
+  - hr
+  - hrs
+  idle:
+  - idl
+  inverter:
+  - inv
+  length:
+  - len
+  lhs:
+  - lh
+  - left
+  machine:
+  - mach
+  - mac
+  - mc
+  - mchn
+  - m/c
+  - machin
+  main motor:
+  - mm
+  minute:
+  - mins
+  - minutes
+  number:
+  - 'no'
+  - num
+  percent:
+  - pct
+  - percentage
+  - perc
+  piecing:
+  - pcs
+  - pc
+  power:
+  - pwr
+  production:
+  - prd
+  - prdd
+  - prdt
+  - prod
+  - prodd
+  - prodn
+  rhs:
+  - rh
+  - right
+  ringframe:
+  - rf
+  - ring
+  shift:
+  - shft
+  slider motor:
+  - sdm
+  speed:
+  - spd
+  - rpm
+  spindle:
+  - sp
+  - spindles
+  - spl
+  stops:
+  - stoppage
+  - stop
+  - stoppages
+  suction motor:
+  - sm
+  tail stock drive motor:
+  - tsdm
+  tapewind motor:
+  - tm
+  target:
+  - tgt
+  - trgt
+  - tar
+  temperature:
+  - temp
+  - tmp
+  thick:
+  - thk
+  thick place:
+  - thickplace
+  torque:
+  - tq
+  - toqure
+  - rotque
+  units:
+  - unit
+  utilization:
+  - uti
+  - util
+  - utlz
+  - utilisation
+  - utilzation
+  - utilizaton
+  versus:
+  - vs
+  vibration:
+  - vib
+  - vibr
+  voltage:
+  - volt
+  weight:
+  - wt
+  - wgt
+  production efficiency:
+  - prod eff
+  - prd eff
+  - prodn eff
+  - peff
+  machine utilization:
+  - mach uti
+  - mach util
+  - m/c uti
+  - mu
+  doff length:
+  - doff len

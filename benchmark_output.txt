@@ -1,0 +1,1676 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4281.64it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Batches:   0%|          | 0/50 [00:00<?, ?it/s]Batches:   2%|▏         | 1/50 [00:01<01:02,  1.28s/it]Batches:   4%|▍         | 2/50 [00:01<00:44,  1.08it/s]Batches:   6%|▌         | 3/50 [00:02<00:38,  1.22it/s]Batches:   8%|▊         | 4/50 [00:03<00:33,  1.36it/s]Batches:  10%|█         | 5/50 [00:03<00:30,  1.47it/s]Batches:  12%|█▏        | 6/50 [00:04<00:27,  1.58it/s]Batches:  14%|█▍        | 7/50 [00:04<00:24,  1.74it/s]Batches:  16%|█▌        | 8/50 [00:05<00:23,  1.78it/s]Batches:  18%|█▊        | 9/50 [00:05<00:22,  1.86it/s]Batches:  20%|██        | 10/50 [00:06<00:20,  1.93it/s]Batches:  22%|██▏       | 11/50 [00:06<00:19,  2.01it/s]Batches:  24%|██▍       | 12/50 [00:07<00:18,  2.08it/s]Batches:  26%|██▌       | 13/50 [00:07<00:17,  2.15it/s]Batches:  28%|██▊       | 14/50 [00:08<00:16,  2.25it/s]Batches:  30%|███       | 15/50 [00:08<00:15,  2.30it/s]Batches:  32%|███▏      | 16/50 [00:08<00:14,  2.32it/s]Batches:  34%|███▍      | 17/50 [00:09<00:19,  1.65it/s]Batches:  36%|███▌      | 18/50 [00:10<00:21,  1.49it/s]Batches:  38%|███▊      | 19/50 [00:11<00:20,  1.51it/s]Batches:  40%|████      | 20/50 [00:12<00:21,  1.43it/s]Batches:  42%|████▏     | 21/50 [00:12<00:19,  1.48it/s]Batches:  44%|████▍     | 22/50 [00:13<00:18,  1.53it/s]Batches:  46%|████▌     | 23/50 [00:13<00:17,  1.58it/s]Batches:  48%|████▊     | 24/50 [00:14<00:15,  1.64it/s]Batches:  50%|█████     | 25/50 [00:15<00:14,  1.70it/s]Batches:  52%|█████▏    | 26/50 [00:15<00:13,  1.80it/s]Batches:  54%|█████▍    | 27/50 [00:16<00:12,  1.78it/s]Batches:  56%|█████▌    | 28/50 [00:16<00:12,  1.76it/s]Batches:  58%|█████▊    | 29/50 [00:17<00:11,  1.76it/s]Batches:  60%|██████    | 30/50 [00:17<00:11,  1.81it/s]Batches:  62%|██████▏   | 31/50 [00:18<00:10,  1.75it/s]Batches:  64%|██████▍   | 32/50 [00:18<00:09,  1.83it/s]Batches:  66%|██████▌   | 33/50 [00:19<00:09,  1.84it/s]Batches:  68%|██████▊   | 34/50 [00:19<00:08,  1.89it/s]Batches:  70%|███████   | 35/50 [00:20<00:07,  1.92it/s]Batches:  72%|███████▏  | 36/50 [00:20<00:07,  1.87it/s]Batches:  74%|███████▍  | 37/50 [00:21<00:06,  1.98it/s]Batches:  76%|███████▌  | 38/50 [00:21<00:05,  2.02it/s]Batches:  78%|███████▊  | 39/50 [00:22<00:05,  1.98it/s]Batches:  80%|████████  | 40/50 [00:22<00:04,  2.06it/s]Batches:  82%|████████▏ | 41/50 [00:23<00:04,  2.12it/s]Batches:  84%|████████▍ | 42/50 [00:23<00:03,  2.17it/s]Batches:  86%|████████▌ | 43/50 [00:24<00:03,  2.21it/s]Batches:  88%|████████▊ | 44/50 [00:24<00:02,  2.25it/s]Batches:  90%|█████████ | 45/50 [00:24<00:02,  2.32it/s]Batches:  92%|█████████▏| 46/50 [00:25<00:01,  2.37it/s]Batches:  94%|█████████▍| 47/50 [00:25<00:01,  2.41it/s]Batches:  96%|█████████▌| 48/50 [00:26<00:00,  2.49it/s]Batches:  98%|█████████▊| 49/50 [00:26<00:00,  2.52it/s]Batches: 100%|██████████| 50/50 [00:26<00:00,  2.76it/s]Batches: 100%|██████████| 50/50 [00:26<00:00,  1.86it/s]
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 11), end_date=datetime.date(2026, 11, 11), data_types=('shift_live',), explicit=True)
+
+================================================================================
+Q01
+================================================================================
+
+User NL       : What was the total production in Kgs in the Ring Frame department Today across All Shift?
+Normalized NL : What was the total production in Kgs in the Ring Frame department Today across All Shift?
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 32, 'shift live': 32, 'doff': 15, 'faults': 1})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME::pms::shift_live::act_production_kgs | actual production | shift live | RRF: 0.032522
+02. RINGFRAME::pms::shift_live::production_kgs | production | shift live | RRF: 0.032266
+03. RINGFRAME::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.032002
+04. RINGFRAME::pms::shift_live::production_in_hanks | production (hanks) | shift live | RRF: 0.030331
+05. RINGFRAME::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.030331
+06. RINGFRAME::pms::shift_live::production_loss_kg | production loss | shift live | RRF: 0.030310
+07. RINGFRAME::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.030303
+08. RINGFRAME::pms::shift_live::eup | eup | shift live | RRF: 0.015385
+09. RINGFRAME::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.014925
+10. RINGFRAME::pms::shift_live::gpss | gpss | shift live | RRF: 0.014493
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 10), end_date=datetime.date(2026, 11, 10), data_types=('shift',), explicit=True)
+
+================================================================================
+Q02
+================================================================================
+
+User NL       : Which machine recorded the highest production in the Speed Frame department Yesterday during Shift 1?
+Normalized NL : Which machine recorded the highest production in the Speed Frame department Yesterday during Shift 1?
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 24, 'shift live': 24, 'doff': 11})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 24
+
+Hybrid Top 10 KPIs:
+01. SPEEDFRAME::pms::shift::hanks | shift hank | shift | RRF: 0.031514
+02. SPEEDFRAME::pms::shift::tgt_production_eff | target production efficiency | shift | RRF: 0.031258
+03. SPEEDFRAME::pms::shift::tgt_production_kgs | target production | shift | RRF: 0.030579
+04. SPEEDFRAME::pms::shift::production_kgs | production | shift | RRF: 0.029857
+05. SPEEDFRAME::pms::shift::production_eff | production efficiency | shift | RRF: 0.029418
+06. SPEEDFRAME::pms::shift::average_flyer_speed | avg. flyer speed | shift | RRF: 0.016393
+07. SPEEDFRAME::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.016393
+08. SPEEDFRAME::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.016129
+09. SPEEDFRAME::pms::shift::average_delivery | avg. delivery speed | shift | RRF: 0.015625
+10. SPEEDFRAME::pms::shift::tgt_machine_uti | target machine utilization | shift | RRF: 0.015625
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q03
+================================================================================
+
+User NL       : Show machine-wise production and average spindle speed in the Comber department for a Particular Date during Any Shift.
+Normalized NL : Show machine-wise production and average spindle speed in the Comber department for a Particular Date during Any Shift.
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 33, 'shift live': 32, 'doff': 9})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. COMBER::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.031099
+02. COMBER::pms::shift_live::production_kgs | production | shift live | RRF: 0.030550
+03. COMBER::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.029857
+04. COMBER::pms::shift_live::hanks | shift hank | shift live | RRF: 0.016393
+05. COMBER::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.016129
+06. COMBER::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.016129
+07. COMBER::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.015873
+08. COMBER::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.015873
+09. COMBER::pms::shift_live::tgt_production_eff_loss_percent | target production efficiency loss | shift live | RRF: 0.015625
+10. COMBER::pms::shift_live::ukg | ukg | shift live | RRF: 0.015385
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 9), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q04
+================================================================================
+
+User NL       : What was the total production in Kgs in the Draw Frame Finisher department This Week across Any Shift?
+Normalized NL : What was the total production in Kgs in the Draw Frame Finisher department This Week across Any Shift?
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 25, 'shift live': 23, 'doff': 7})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 48
+
+Hybrid Top 10 KPIs:
+01. DRAWFRAMEFINISHER::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.032522
+02. DRAWFRAMEFINISHER::pms::shift::tgt_production_kgs | target production | shift | RRF: 0.032018
+03. DRAWFRAMEFINISHER::pms::shift::production_kgs | production | shift | RRF: 0.032002
+04. DRAWFRAMEFINISHER::pms::shift_live::production_kgs | production | shift live | RRF: 0.031498
+05. DRAWFRAMEFINISHER::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.030090
+06. DRAWFRAMEFINISHER::pms::shift::tgt_production_eff | target production efficiency | shift | RRF: 0.030077
+07. DRAWFRAMEFINISHER::pms::shift::production_eff | production efficiency | shift | RRF: 0.028571
+08. DRAWFRAMEFINISHER::pms::shift::hanks | shift hank | shift | RRF: 0.015385
+09. DRAWFRAMEFINISHER::pms::shift_live::hanks | shift hank | shift live | RRF: 0.015152
+10. DRAWFRAMEFINISHER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.014925
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 10, 1), end_date=datetime.date(2026, 10, 31), data_types=('shift',), explicit=True)
+
+================================================================================
+Q05
+================================================================================
+
+User NL       : Compare machine-wise production between This Month and Last Month in the Carding department across All Shifts.
+Normalized NL : Compare machine-wise production between This Month and Last Month in the Carding department across All Shifts.
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 38, 'shift live': 38, 'doff': 8})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 38
+
+Hybrid Top 10 KPIs:
+01. CARDING::pms::shift::tgt_production_eff | target production efficiency | shift | RRF: 0.032002
+02. CARDING::pms::shift::production_eff | production efficiency | shift | RRF: 0.031258
+03. CARDING::pms::shift::tgt_production_kgs | target production | shift | RRF: 0.031054
+04. CARDING::pms::shift::tgt_production_eff_loss | target production efficiency loss | shift | RRF: 0.031010
+05. CARDING::pms::shift::production_kgs | production | shift | RRF: 0.030303
+06. CARDING::pms::shift::run_time_minute | run time | shift | RRF: 0.029631
+07. CARDING::pms::shift::hanks | shift hank | shift | RRF: 0.016393
+08. CARDING::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.016393
+09. CARDING::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015625
+10. CARDING::pms::shift::tgt_machine_uti | target machine utilization | shift | RRF: 0.014493
+Resolved Dept : ('LAPFORMER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q06
+================================================================================
+
+User NL       : Which machine recorded the highest average spindle speed in the Lap Former department on a Particular Date during Shift 2?
+Normalized NL : Which machine recorded the highest average spindle speed in the Lap Former department on a Particular Date during Shift 2?
+Resolved Dept : ('LAPFORMER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 31, 'shift live': 31, 'doff': 6})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 31
+
+Hybrid Top 10 KPIs:
+01. LAPFORMER::pms::shift_live::doff_per_lap_weight | doff per lap weight | shift live | RRF: 0.030303
+02. LAPFORMER::pms::shift_live::lap_weight_stops | lap weight stops | shift live | RRF: 0.030118
+03. LAPFORMER::pms::shift_live::avg_doff_min | avg. doff time | shift live | RRF: 0.029631
+04. LAPFORMER::pms::shift_live::avg_lapweight_kg | avg. lap weight (kg) | shift live | RRF: 0.016393
+05. LAPFORMER::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016393
+06. LAPFORMER::pms::shift_live::average_delivery | avg. delivery speed | shift live | RRF: 0.016129
+07. LAPFORMER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.016129
+08. LAPFORMER::pms::shift_live::avg_lapweight_gm | avg. lap weight (g/m) | shift live | RRF: 0.015873
+09. LAPFORMER::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.015873
+10. LAPFORMER::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.015625
+Resolved Dept : ('DRAWFRAMEBREAKER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q07
+================================================================================
+
+User NL       : Show average, minimum, and maximum voltage in the Draw Frame Breaker department during the Current Shift.
+Normalized NL : Show average, minimum, and maximum voltage in the Draw Frame Breaker department during the Current Shift.
+Resolved Dept : ('DRAWFRAMEBREAKER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter()
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 0
+
+Hybrid Top 10 KPIs:
+No candidates found
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 10), end_date=datetime.date(2026, 11, 10), data_types=('shift',), explicit=True)
+
+================================================================================
+Q08
+================================================================================
+
+User NL       : Which machine consumed the highest kWh in the Comber department Yesterday during Shift 3?
+Normalized NL : Which machine consumed the highest kWh in the Comber department Yesterday during Shift 3?
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 33, 'shift live': 32, 'doff': 9})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 33
+
+Hybrid Top 10 KPIs:
+01. COMBER::pms::shift::total_kwh | total kwh | shift | RRF: 0.032787
+02. COMBER::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.016129
+03. COMBER::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015873
+04. COMBER::pms::shift::production_kgs | production | shift | RRF: 0.015625
+05. COMBER::pms::shift::idle_time_minute | idle time | shift | RRF: 0.015385
+06. COMBER::pms::shift::production_eff | production efficiency | shift | RRF: 0.015152
+07. COMBER::pms::shift::run_time_minute | run time | shift | RRF: 0.014925
+08. COMBER::pms::shift::power_fail_time_minute | powerfail time | shift | RRF: 0.014706
+09. COMBER::pms::shift::tgt_machine_uti | target machine utilization | shift | RRF: 0.014493
+10. COMBER::pms::shift::hanks | shift hank | shift | RRF: 0.014286
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 1), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q09
+================================================================================
+
+User NL       : Show machine-wise average current, power factor, frequency, kVA, and kvar in the Carding department This Month across Any Shift.
+Normalized NL : Show machine-wise average current, power factor, frequency, kVA, and kvar in the Carding department This Month across Any Shift.
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 38, 'shift live': 38, 'doff': 8})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 76
+
+Hybrid Top 10 KPIs:
+01. CARDING::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.031514
+02. CARDING::pms::shift::total_kwh | total kwh | shift | RRF: 0.031010
+03. CARDING::pms::shift_live::power_fail_time_minute | powerfail time | shift live | RRF: 0.029631
+04. CARDING::pms::shift::power_fail_time_minute | powerfail time | shift | RRF: 0.029437
+05. CARDING::pms::shift::avg_delivery_speed | avg. delivery speed | shift | RRF: 0.016393
+06. CARDING::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016393
+07. CARDING::pms::shift_live::avg_delivery_speed | avg. delivery speed | shift live | RRF: 0.016129
+08. CARDING::pms::shift::avg_canlength | avg can length | shift | RRF: 0.015873
+09. CARDING::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.015873
+10. CARDING::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.015625
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 9), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q10
+================================================================================
+
+User NL       : Compare kVAh and kvarh consumption in the Draw Frame Finisher department between Shift 1, Shift 2, and Shift 3 This Week.
+Normalized NL : Compare kVAh and kvarh consumption in the Draw Frame Finisher department between Shift 1, Shift 2, and Shift 3 This Week.
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 25, 'shift live': 23, 'doff': 7})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 48
+
+Hybrid Top 10 KPIs:
+01. DRAWFRAMEFINISHER::pms::shift::total_kwh | total kwh | shift | RRF: 0.016393
+02. DRAWFRAMEFINISHER::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016393
+03. DRAWFRAMEFINISHER::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.016129
+04. DRAWFRAMEFINISHER::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.016129
+05. DRAWFRAMEFINISHER::pms::shift_live::tgt_machine_uti | target machine utilization | shift live | RRF: 0.015873
+06. DRAWFRAMEFINISHER::pms::shift::tgt_production_eff | target production efficiency | shift | RRF: 0.015625
+07. DRAWFRAMEFINISHER::pms::shift::tgt_machine_uti | target machine utilization | shift | RRF: 0.015385
+08. DRAWFRAMEFINISHER::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.015152
+09. DRAWFRAMEFINISHER::pms::shift::tgt_production_eff_loss | target production efficiency loss | shift | RRF: 0.014925
+10. DRAWFRAMEFINISHER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.014706
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 11), end_date=datetime.date(2026, 11, 11), data_types=('shift_live',), explicit=True)
+
+================================================================================
+Q11
+================================================================================
+
+User NL       : Which machine recorded the highest UKG and GPSS in the Comber department Today during Any Shift?
+Normalized NL : Which machine recorded the highest UKG and GPSS in the Comber department Today during Any Shift?
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 33, 'shift live': 32, 'doff': 9})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. COMBER::pms::shift_live::ukg | ukg | shift live | RRF: 0.032522
+02. COMBER::pms::shift_live::tgt_ukg | target ukg | shift live | RRF: 0.032018
+03. COMBER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.016129
+04. COMBER::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.015873
+05. COMBER::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.015385
+06. COMBER::pms::shift_live::tgt_machine_uti | target machine utilization | shift live | RRF: 0.015152
+07. COMBER::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.014925
+08. COMBER::pms::shift_live::thick_place_stops | thick place stops | shift live | RRF: 0.014706
+09. COMBER::pms::shift_live::empty_lap_stops | empty lap stops | shift live | RRF: 0.014493
+10. COMBER::pms::shift_live::current_length | current length | shift live | RRF: 0.014286
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q12
+================================================================================
+
+User NL       : Show machine-wise UKG, GPSS, Gms, and production in the Draw Frame Finisher department for a Particular Month across All Shifts.
+Normalized NL : Show machine-wise UKG, GPSS, Gms, and production in the Draw Frame Finisher department for a Particular Month across All Shifts.
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 25, 'shift live': 23, 'doff': 7})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 23
+
+Hybrid Top 10 KPIs:
+01. DRAWFRAMEFINISHER::pms::shift_live::tgt_ukg | target ukg | shift live | RRF: 0.032787
+02. DRAWFRAMEFINISHER::pms::shift_live::ukg | ukg | shift live | RRF: 0.032258
+03. DRAWFRAMEFINISHER::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.031250
+04. DRAWFRAMEFINISHER::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.030536
+05. DRAWFRAMEFINISHER::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.029631
+06. DRAWFRAMEFINISHER::pms::shift_live::hanks | shift hank | shift live | RRF: 0.015873
+07. DRAWFRAMEFINISHER::pms::shift_live::tgt_machine_uti | target machine utilization | shift live | RRF: 0.015873
+08. DRAWFRAMEFINISHER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.015385
+09. DRAWFRAMEFINISHER::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.015152
+10. DRAWFRAMEFINISHER::pms::shift_live::production_kgs | production | shift live | RRF: 0.014925
+Resolved Dept : ('LAPFORMER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 2), end_date=datetime.date(2026, 11, 8), data_types=('shift',), explicit=True)
+
+================================================================================
+Q13
+================================================================================
+
+User NL       : Which machine recorded the lowest average UKG in the Lap Former department Last Week during Shift 1?
+Normalized NL : Which machine recorded the lowest average UKG in the Lap Former department Last Week during Shift 1?
+Resolved Dept : ('LAPFORMER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 31, 'shift live': 31, 'doff': 6})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 31
+
+Hybrid Top 10 KPIs:
+01. LAPFORMER::pms::shift::ukg | ukg | shift | RRF: 0.032522
+02. LAPFORMER::pms::shift::avg_lapweight_gm | avg. lap weight (g/m) | shift | RRF: 0.031258
+03. LAPFORMER::pms::shift::tgt_ukg | target ukg | shift | RRF: 0.031250
+04. LAPFORMER::pms::shift::avg_doff_min | avg. doff time | shift | RRF: 0.029418
+05. LAPFORMER::pms::shift::avg_lapweight_kg | avg. lap weight (kg) | shift | RRF: 0.016393
+06. LAPFORMER::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.016129
+07. LAPFORMER::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.015873
+08. LAPFORMER::pms::shift::lap_weight_stops | lap weight stops | shift | RRF: 0.015385
+09. LAPFORMER::pms::shift::target_weight | target weight | shift | RRF: 0.015152
+10. LAPFORMER::pms::shift::idle_time_minute | idle time | shift | RRF: 0.015152
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 10, 1), end_date=datetime.date(2026, 10, 31), data_types=('shift',), explicit=True)
+
+================================================================================
+Q14
+================================================================================
+
+User NL       : Compare production and energy consumption per Kg in the Carding department between This Month and Last Month across Any Shift.
+Normalized NL : Compare production and energy consumption per Kg in the Carding department between This Month and Last Month across Any Shift.
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 38, 'shift live': 38, 'doff': 8})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 38
+
+Hybrid Top 10 KPIs:
+01. CARDING::pms::shift::total_kwh | total kwh | shift | RRF: 0.032787
+02. CARDING::pms::shift::production_kgs | production | shift | RRF: 0.031754
+03. CARDING::pms::shift::tgt_production_eff | target production efficiency | shift | RRF: 0.030798
+04. CARDING::pms::shift::calc_waste_kg | calculated waste | shift | RRF: 0.030622
+05. CARDING::pms::shift::tgt_production_kgs | target production | shift | RRF: 0.030536
+06. CARDING::pms::shift::production_eff | production efficiency | shift | RRF: 0.030118
+07. CARDING::pms::shift::tgt_production_eff_loss | target production efficiency loss | shift | RRF: 0.029412
+08. CARDING::pms::shift::ukg_energy_monitoring | ukg energy monitoring | shift | RRF: 0.015873
+09. CARDING::pms::shift::hanks | shift hank | shift | RRF: 0.015385
+10. CARDING::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015152
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 11), end_date=datetime.date(2026, 11, 11), data_types=('shift_live',), explicit=True)
+
+================================================================================
+Q15
+================================================================================
+
+User NL       : Show machine-wise A%, U%, and CVM% in the Speed Frame department Today during Any Shift.
+Normalized NL : Show machine-wise A%, U%, and CVM% in the Speed Frame department Today during Any Shift.
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 24, 'shift live': 24, 'doff': 11})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 24
+
+Hybrid Top 10 KPIs:
+01. SPEEDFRAME::pms::shift_live::average_flyer_speed | avg. flyer speed | shift live | RRF: 0.016393
+02. SPEEDFRAME::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.016393
+03. SPEEDFRAME::pms::shift_live::average_delivery | avg. delivery speed | shift live | RRF: 0.016129
+04. SPEEDFRAME::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016129
+05. SPEEDFRAME::pms::shift_live::avg_doff_min | avg. doff time | shift live | RRF: 0.015873
+06. SPEEDFRAME::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.015625
+07. SPEEDFRAME::pms::shift_live::no_of_doffs | total doffs | shift live | RRF: 0.015385
+08. SPEEDFRAME::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.015152
+09. SPEEDFRAME::pms::shift_live::current_length | current length | shift live | RRF: 0.014925
+10. SPEEDFRAME::pms::shift_live::doff_time_minute | doff time | shift live | RRF: 0.014706
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 10), end_date=datetime.date(2026, 11, 10), data_types=('shift',), explicit=True)
+
+================================================================================
+Q16
+================================================================================
+
+User NL       : Which machine recorded the highest Thick Place/Hr in the Comber department Yesterday during Shift 2?
+Normalized NL : Which machine recorded the highest Thick Place/Hr in the Comber department Yesterday during Shift 2?
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 33, 'shift live': 32, 'doff': 9})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 33
+
+Hybrid Top 10 KPIs:
+01. COMBER::pms::shift::thick_place_stops | thick place stops | shift | RRF: 0.032787
+02. COMBER::pms::shift::idle_time_minute | idle time | shift | RRF: 0.032258
+03. COMBER::pms::shift::run_time_minute | run time | shift | RRF: 0.031010
+04. COMBER::pms::shift::power_fail_time_minute | powerfail time | shift | RRF: 0.030579
+05. COMBER::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015873
+06. COMBER::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.015625
+07. COMBER::pms::shift::tgt_machine_uti | target machine utilization | shift | RRF: 0.015152
+08. COMBER::pms::shift::u_percent_stops | u% stops | shift | RRF: 0.014925
+09. COMBER::pms::shift::hanks | shift hank | shift | RRF: 0.014493
+10. COMBER::pms::shift::production_eff | production efficiency | shift | RRF: 0.014286
+Resolved Dept : ('DRAWFRAMEBREAKER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 9), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q17
+================================================================================
+
+User NL       : Compare CV(2cm), CV(5cm), CV(10cm), CV(25cm), CV(50cm), CV(1m), CV(3m), and CV(5m) in the Draw Frame Breaker department This Week across All Shifts.
+Normalized NL : Compare CV(2cm), CV(5cm), CV(10cm), CV(25cm), CV(50cm), CV(1m), CV(3m), and CV(5m) in the Draw Frame Breaker department This Week across All Shifts.
+Resolved Dept : ('DRAWFRAMEBREAKER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter()
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 0
+
+Hybrid Top 10 KPIs:
+No candidates found
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 1), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q18
+================================================================================
+
+User NL       : Which machine recorded the best quality performance based on A%, U%, and CVM% in the Carding department This Month?
+Normalized NL : Which machine recorded the best quality performance based on A%, U%, and CVM% in the Carding department This Month?
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 38, 'shift live': 38, 'doff': 8})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 76
+
+Hybrid Top 10 KPIs:
+01. CARDING::pms::shift::quality_fault | quality fault | shift | RRF: 0.031099
+02. CARDING::pms::shift_live::quality_fault | quality fault | shift live | RRF: 0.030622
+03. CARDING::pms::shift_live::del_u_percent | del u% | shift live | RRF: 0.030550
+04. CARDING::pms::shift::del_u_percent | del u% | shift | RRF: 0.030159
+05. CARDING::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016393
+06. CARDING::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.016129
+07. CARDING::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.015873
+08. CARDING::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015625
+09. CARDING::pms::shift_live::5m_cv | 5m cv | shift live | RRF: 0.015385
+10. CARDING::pms::shift::5m_cv | 5m cv | shift | RRF: 0.015152
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 11), end_date=datetime.date(2026, 11, 11), data_types=('shift_live',), explicit=True)
+
+================================================================================
+Q19
+================================================================================
+
+User NL       : Show machine-wise total breaks, end breaks, startup breaks, and idle occurrences in the Ring Frame department Today during Shift 1.
+Normalized NL : Show machine-wise total breaks, end breaks, startup breaks, and idle occurrences in the Ring Frame department Today during Shift 1.
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 32, 'shift live': 32, 'doff': 15, 'faults': 1})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.032787
+02. RINGFRAME::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.016129
+03. RINGFRAME::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.015873
+04. RINGFRAME::pms::shift_live::no_of_doffs | total doffs | shift live | RRF: 0.015625
+05. RINGFRAME::pms::shift_live::doff_time_minute | doff time | shift live | RRF: 0.015385
+06. RINGFRAME::pms::shift_live::avg_doff_min | avg. doff time | shift live | RRF: 0.015152
+07. RINGFRAME::pms::shift_live::power_fail_time_minute | powerfail time | shift live | RRF: 0.014925
+08. RINGFRAME::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.014706
+09. RINGFRAME::pms::shift_live::worked_spindle | worked spindles | shift live | RRF: 0.014493
+10. RINGFRAME::pms::shift_live::lot_number | lot name | shift live | RRF: 0.014286
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q20
+================================================================================
+
+User NL       : Which machine recorded the highest number of slip and rogue occurrences in the Ring Frame YBS department during the Current Shift?
+Normalized NL : Which machine recorded the highest number of slip and rogue occurrences in the Ring Frame YBS department during the Current Shift?
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 74, 'shift live': 74, 'doff': 47})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 74
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME_YBS::pms::shift_live::total_slip | total slip spindles | shift live | RRF: 0.031281
+02. RINGFRAME_YBS::pms::shift_live::current_slip | total slip spindles | shift live | RRF: 0.031099
+03. RINGFRAME_YBS::pms::shift_live::total_slip_rhs | slip in rhs | shift live | RRF: 0.031010
+04. RINGFRAME_YBS::pms::shift_live::current_rogue | total rogue spindles | shift live | RRF: 0.030798
+05. RINGFRAME_YBS::pms::shift_live::total_rogue | total rogue spindles | shift live | RRF: 0.030536
+06. RINGFRAME_YBS::pms::shift_live::total_rogue_lhs | rogue in lhs | shift live | RRF: 0.016393
+07. RINGFRAME_YBS::pms::shift_live::total_rogue_rhs | rogue in rhs | shift live | RRF: 0.016129
+08. RINGFRAME_YBS::pms::shift_live::total_slip_lhs | slip in lhs | shift live | RRF: 0.015873
+09. RINGFRAME_YBS::pms::shift_live::current_slip_rhs | no of slip in rhs | shift live | RRF: 0.015625
+10. RINGFRAME_YBS::pms::shift_live::total_ebhsh | eb/100sh | shift live | RRF: 0.014925
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 9), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q21
+================================================================================
+
+User NL       : Compare idle time, EM time, Mending Idle time, and spindle efficiency in the Ring Frame YBS department This Week across All Shifts.
+Normalized NL : Compare idle time, EM time, Mending Idle time, and spindle efficiency in the Ring Frame YBS department This Week across All Shifts.
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 74, 'shift live': 74, 'doff': 47})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 148
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME_YBS::pms::shift::em_time_idle | em idle | shift | RRF: 0.030366
+02. RINGFRAME_YBS::pms::shift_live::em_time_idle | em idle | shift live | RRF: 0.029911
+03. RINGFRAME_YBS::pms::shift::mending_time_idle | mending time idle | shift | RRF: 0.016393
+04. RINGFRAME_YBS::pms::shift_live::total_idle | total idle spindles | shift live | RRF: 0.016393
+05. RINGFRAME_YBS::pms::shift_live::mending_time_idle | mending time idle | shift live | RRF: 0.016129
+06. RINGFRAME_YBS::pms::shift::current_idle | total idle spindles | shift | RRF: 0.016129
+07. RINGFRAME_YBS::pms::shift::total_idle | total idle spindles | shift | RRF: 0.015873
+08. RINGFRAME_YBS::pms::shift_live::current_idle | total idle spindles | shift live | RRF: 0.015625
+09. RINGFRAME_YBS::pms::shift::mending_time_startup | mending time startup | shift | RRF: 0.015385
+10. RINGFRAME_YBS::pms::shift::idle_time_minute | idle time | shift | RRF: 0.015385
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q22
+================================================================================
+
+User NL       : Which machine recorded the highest number of momentary end breaks in the Ring Frame YBS department on a Particular Date during Any Shift?
+Normalized NL : Which machine recorded the highest number of momentary end breaks in the Ring Frame YBS department on a Particular Date during Any Shift?
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 74, 'shift live': 74, 'doff': 47})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 74
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME_YBS::pms::shift_live::current_breaks | total no of breaks | shift live | RRF: 0.032018
+02. RINGFRAME_YBS::pms::shift_live::total_breaks | total no of breaks | shift live | RRF: 0.032002
+03. RINGFRAME_YBS::pms::shift_live::total_breaks_rhs | breaks in rhs | shift live | RRF: 0.031054
+04. RINGFRAME_YBS::pms::shift_live::total_all_breaks | total break all | shift live | RRF: 0.030798
+05. RINGFRAME_YBS::pms::shift_live::current_breaks_rhs | no of breaks in rhs | shift live | RRF: 0.030303
+06. RINGFRAME_YBS::pms::shift_live::total_startupbreak | total startup breaks | shift live | RRF: 0.028992
+07. RINGFRAME_YBS::pms::shift_live::total_breaks_lhs | breaks in lhs | shift live | RRF: 0.016393
+08. RINGFRAME_YBS::pms::shift_live::total_break_time | total break time | shift live | RRF: 0.015625
+09. RINGFRAME_YBS::pms::shift_live::current_breaks_lhs | no of breaks in lhs | shift live | RRF: 0.015385
+10. RINGFRAME_YBS::pms::shift_live::total_normal_breaks | total normal breaks | shift live | RRF: 0.015385
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 10), end_date=datetime.date(2026, 11, 10), data_types=('shift',), explicit=True)
+
+================================================================================
+Q23
+================================================================================
+
+User NL       : Show machine-wise total doffs, average doff length, and total doffing time in the Ring Frame department Yesterday during Shift 2.
+Normalized NL : Show machine-wise total doffs, average doff length, and total doffing time in the Ring Frame department Yesterday during Shift 2.
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 32, 'shift live': 32, 'doff': 15, 'faults': 1})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME::pms::shift::doff_time_minute | doff time | shift | RRF: 0.032522
+02. RINGFRAME::pms::shift::avg_doff_min | avg. doff time | shift | RRF: 0.032266
+03. RINGFRAME::pms::shift::no_of_doffs | total doffs | shift | RRF: 0.032002
+04. RINGFRAME::pms::shift::average_tpi | average tpi | shift | RRF: 0.030550
+05. RINGFRAME::pms::shift::idle_time_minute | idle time | shift | RRF: 0.030331
+06. RINGFRAME::pms::shift::run_time_minute | run time | shift | RRF: 0.029670
+07. RINGFRAME::pms::shift::average_spindle_speed | avg. spindle speed | shift | RRF: 0.029418
+08. RINGFRAME::pms::shift::average_delivery | avg. delivery speed | shift | RRF: 0.015385
+09. RINGFRAME::pms::shift::ukg | ukg | shift | RRF: 0.015152
+10. RINGFRAME::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015152
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 11), end_date=datetime.date(2026, 11, 11), data_types=('shift_live',), explicit=True)
+
+================================================================================
+Q24
+================================================================================
+
+User NL       : Which machine generated the highest total waste and Pneumafil waste in Kgs in the Ring Frame YBS department Today?
+Normalized NL : Which machine generated the highest total waste and pneumafill waste in Kgs in the Ring Frame YBS department Today?
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 74, 'shift live': 74, 'doff': 47})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 74
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME_YBS::pms::shift_live::waste_percent | waste % | shift live | RRF: 0.032787
+02. RINGFRAME_YBS::pms::shift_live::production_kgs | production | shift live | RRF: 0.031754
+03. RINGFRAME_YBS::pms::shift_live::total_ebhsh | eb/100sh | shift live | RRF: 0.031746
+04. RINGFRAME_YBS::pms::shift_live::current_pneumafill_kg | pneumafill kg (current) | shift live | RRF: 0.031514
+05. RINGFRAME_YBS::pms::shift_live::total_ebhsh_rhs | eb/100sh in rhs | shift live | RRF: 0.015625
+06. RINGFRAME_YBS::pms::shift_live::ukg | ukg | shift live | RRF: 0.015152
+07. RINGFRAME_YBS::pms::shift_live::total_ebhsh_lhs | eb/100sh in lhs | shift live | RRF: 0.014925
+08. RINGFRAME_YBS::pms::shift_live::lot_number | lot name | shift live | RRF: 0.014706
+09. RINGFRAME_YBS::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.014493
+10. RINGFRAME_YBS::pms::shift_live::spindle_efficiency | total spindle efficiency | shift live | RRF: 0.014286
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 1), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q25
+================================================================================
+
+User NL       : Compare total waste and waste percentage across all machines in the Ring Frame YBS department This Month during Any Shift.
+Normalized NL : Compare total waste and waste percentage across all machine in the Ring Frame YBS department This Month during Any Shift.
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 74, 'shift live': 74, 'doff': 47})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 148
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME_YBS::pms::shift::waste_percent | waste % | shift | RRF: 0.032522
+02. RINGFRAME_YBS::pms::shift_live::waste_percent | waste % | shift live | RRF: 0.032522
+03. RINGFRAME_YBS::pms::shift::total_ebhsh | eb/100sh | shift | RRF: 0.030310
+04. RINGFRAME_YBS::pms::shift_live::total_ebhsh | eb/100sh | shift live | RRF: 0.029857
+05. RINGFRAME_YBS::pms::shift::total_all_breaks | total break all | shift | RRF: 0.015873
+06. RINGFRAME_YBS::pms::shift::total_idle_percent | total idle % | shift | RRF: 0.015873
+07. RINGFRAME_YBS::pms::shift_live::total_all_breaks | total break all | shift live | RRF: 0.015625
+08. RINGFRAME_YBS::pms::shift_live::total_idle_percent | total idle % | shift live | RRF: 0.015625
+09. RINGFRAME_YBS::pms::shift::idle_rhs_percent | idle % rhs | shift | RRF: 0.015385
+10. RINGFRAME_YBS::pms::shift_live::idle_rhs_percent | idle % rhs | shift live | RRF: 0.015152
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 9), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q26
+================================================================================
+
+User NL       : Show machine-wise production, total breaks, idle time, and waste percentage in the Ring Frame department This Week across All Shifts.
+Normalized NL : Show machine-wise production, total breaks, idle time, and waste percentage in the Ring Frame department This Week across All Shifts.
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 32, 'shift live': 32, 'doff': 15, 'faults': 1})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 64
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.032266
+02. RINGFRAME::pms::shift::idle_time_minute | idle time | shift | RRF: 0.032258
+03. RINGFRAME::pms::shift::calc_waste_kg | calculated waste | shift | RRF: 0.016393
+04. RINGFRAME::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.015873
+05. RINGFRAME::pms::shift::production_in_hanks | production (hanks) | shift | RRF: 0.015625
+06. RINGFRAME::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015625
+07. RINGFRAME::pms::shift_live::production_in_hanks | production (hanks) | shift live | RRF: 0.015385
+08. RINGFRAME::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.015385
+09. RINGFRAME::pms::shift::act_production_kgs | actual production | shift | RRF: 0.015152
+10. RINGFRAME::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.015152
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q27
+================================================================================
+
+User NL       : Which machine recorded the highest utilization in the Speed Frame department during the Current Shift?
+Normalized NL : Which machine recorded the highest utilization in the Speed Frame department during the Current Shift?
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 24, 'shift live': 24, 'doff': 11})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 24
+
+Hybrid Top 10 KPIs:
+01. SPEEDFRAME::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.032522
+02. SPEEDFRAME::pms::shift_live::tgt_machine_uti | target machine utilization | shift live | RRF: 0.032266
+03. SPEEDFRAME::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016129
+04. SPEEDFRAME::pms::shift_live::average_flyer_speed | avg. flyer speed | shift live | RRF: 0.015873
+05. SPEEDFRAME::pms::shift_live::average_delivery | avg. delivery speed | shift live | RRF: 0.015625
+06. SPEEDFRAME::pms::shift_live::hanks | shift hank | shift live | RRF: 0.015625
+07. SPEEDFRAME::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.015385
+08. SPEEDFRAME::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.015152
+09. SPEEDFRAME::pms::shift_live::lot_number | lot name | shift live | RRF: 0.014925
+10. SPEEDFRAME::pms::shift_live::no_of_doffs | total doffs | shift live | RRF: 0.014706
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q28
+================================================================================
+
+User NL       : Show total machines, running machines, stopped machines, and machine utilization in the Carding department during the Current Shift.
+Normalized NL : Show total machine, running machine, stopped machine, and machine utilization in the Carding department during the Current Shift.
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 38, 'shift live': 38, 'doff': 8})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 38
+
+Hybrid Top 10 KPIs:
+01. CARDING::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.032266
+02. CARDING::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.031281
+03. CARDING::pms::shift_live::tgt_machine_uti | target machine utilization | shift live | RRF: 0.031054
+04. CARDING::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.030159
+05. CARDING::pms::shift_live::line_2_status | line 2 status | shift live | RRF: 0.029670
+06. CARDING::pms::shift_live::sliver_break | sliver break | shift live | RRF: 0.016393
+07. CARDING::pms::shift_live::line_1_status | line 1 status | shift live | RRF: 0.015625
+08. CARDING::pms::shift_live::total_breaks | total no of breaks | shift live | RRF: 0.015625
+09. CARDING::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.015385
+10. CARDING::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.015152
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 10), end_date=datetime.date(2026, 11, 10), data_types=('shift',), explicit=True)
+
+================================================================================
+Q29
+================================================================================
+
+User NL       : Compare allotted spindles and worked spindles in the Ring Frame department during Shift 1, Shift 2, and Shift 3 Yesterday.
+Normalized NL : Compare allotted spindles and worked spindles in the Ring Frame department during Shift 1, Shift 2, and Shift 3 Yesterday.
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 32, 'shift live': 32, 'doff': 15, 'faults': 1})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME::pms::shift::worked_spindle | worked spindles | shift | RRF: 0.032787
+02. RINGFRAME::pms::shift::no_of_spindles | allotted spindles | shift | RRF: 0.032258
+03. RINGFRAME::pms::shift::average_spindle_speed | avg. spindle speed | shift | RRF: 0.015873
+04. RINGFRAME::pms::shift::gpss | gpss | shift | RRF: 0.015625
+05. RINGFRAME::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015385
+06. RINGFRAME::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.015152
+07. RINGFRAME::pms::shift::no_of_doffs | total doffs | shift | RRF: 0.014925
+08. RINGFRAME::pms::shift::tgt_machine_uti | target machine utilization | shift | RRF: 0.014706
+09. RINGFRAME::pms::shift::set_tpi | tpi | shift | RRF: 0.014493
+10. RINGFRAME::pms::shift::idle_time_minute | idle time | shift | RRF: 0.014286
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q30
+================================================================================
+
+User NL       : Which machines recorded production below their shift targets in the Draw Frame Finisher department during the Last Shift?
+Normalized NL : Which machine recorded production below their shift target in the Draw Frame Finisher department during the Last Shift?
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 25, 'shift live': 23, 'doff': 7})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 23
+
+Hybrid Top 10 KPIs:
+01. DRAWFRAMEFINISHER::pms::shift_live::tgt_machine_uti | target machine utilization | shift live | RRF: 0.031778
+02. DRAWFRAMEFINISHER::pms::shift_live::hanks | shift hank | shift live | RRF: 0.031746
+03. DRAWFRAMEFINISHER::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.031545
+04. DRAWFRAMEFINISHER::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.031514
+05. DRAWFRAMEFINISHER::pms::shift_live::production_kgs | production | shift live | RRF: 0.029851
+06. DRAWFRAMEFINISHER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.016129
+07. DRAWFRAMEFINISHER::pms::shift_live::tgt_ukg | target ukg | shift live | RRF: 0.015625
+08. DRAWFRAMEFINISHER::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.015625
+09. DRAWFRAMEFINISHER::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.015152
+10. DRAWFRAMEFINISHER::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.014706
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q31
+================================================================================
+
+User NL       : Show machine-wise production, kWh, average RPM, and power factor in the Comber department on a Particular Date during Shift 1.
+Normalized NL : Show machine-wise production, kWh, average RPM, and power factor in the Comber department on a Particular Date during Shift 1.
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 33, 'shift live': 32, 'doff': 9})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. COMBER::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.032787
+02. COMBER::pms::shift_live::production_kgs | production | shift live | RRF: 0.030835
+03. COMBER::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.030366
+04. COMBER::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.029851
+05. COMBER::pms::shift_live::power_fail_time_minute | powerfail time | shift live | RRF: 0.029670
+06. COMBER::pms::shift_live::hanks | shift hank | shift live | RRF: 0.016129
+07. COMBER::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.015873
+08. COMBER::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.015625
+09. COMBER::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.015625
+10. COMBER::pms::shift_live::tgt_production_eff_loss_percent | target production efficiency loss | shift live | RRF: 0.015385
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 9), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q32
+================================================================================
+
+User NL       : Compare production, power consumption, and machine utilization in the Carding department across Shift 1, Shift 2, and Shift 3 This Week.
+Normalized NL : Compare production, power consumption, and machine utilization in the Carding department across Shift 1, Shift 2, and Shift 3 This Week.
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 38, 'shift live': 38, 'doff': 8})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 76
+
+Hybrid Top 10 KPIs:
+01. CARDING::pms::shift::total_kwh | total kwh | shift | RRF: 0.029211
+02. CARDING::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.029199
+03. CARDING::pms::shift::line_2_status | line 2 status | shift | RRF: 0.016393
+04. CARDING::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.016393
+05. CARDING::pms::shift_live::line_2_status | line 2 status | shift live | RRF: 0.016129
+06. CARDING::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.016129
+07. CARDING::pms::shift::line_1_status | line 1 status | shift | RRF: 0.015873
+08. CARDING::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.015873
+09. CARDING::pms::shift_live::line_1_status | line 1 status | shift live | RRF: 0.015625
+10. CARDING::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.015625
+Resolved Dept : ('SPEEDFRAME', 'RINGFRAME', 'CARDING', 'COMBER')
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 1), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q33
+================================================================================
+
+User NL       : Which department among Ring Frame, Speed Frame, Comber, and Carding recorded the highest production and lowest energy consumption per Kg This Month?
+Normalized NL : Which department among Ring Frame, Speed Frame, Comber, and Carding recorded the highest production and lowest energy consumption per Kg This Month?
+Resolved Dept : ('SPEEDFRAME', 'RINGFRAME', 'CARDING', 'COMBER')
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 127, 'shift live': 126, 'doff': 43, 'faults': 1})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 253
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME::pms::shift::eup | eup | shift | RRF: 0.016393
+02. RINGFRAME::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.016393
+03. RINGFRAME::pms::shift_live::eup | eup | shift live | RRF: 0.016129
+04. RINGFRAME::pms::shift::production_eff | production efficiency | shift | RRF: 0.016129
+05. COMBER::pms::shift::ukg | ukg | shift | RRF: 0.015873
+06. CARDING::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.015873
+07. COMBER::pms::shift_live::ukg | ukg | shift live | RRF: 0.015625
+08. CARDING::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.015625
+09. RINGFRAME::pms::shift::ukg | ukg | shift | RRF: 0.015385
+10. CARDING::pms::shift::production_eff | production efficiency | shift | RRF: 0.015385
+Resolved Dept : ('LAPFORMER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 11), end_date=datetime.date(2026, 11, 11), data_types=('shift_live',), explicit=True)
+
+================================================================================
+Q34
+================================================================================
+
+User NL       : Show the top five and bottom five machines based on production in the Lap Former department Today across Any Shift.
+Normalized NL : Show the top five and bottom five machine based on production in the Lap Former department Today across Any Shift.
+Resolved Dept : ('LAPFORMER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 31, 'shift live': 31, 'doff': 6})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 31
+
+Hybrid Top 10 KPIs:
+01. LAPFORMER::pms::shift_live::production_hanks | production hanks | shift live | RRF: 0.030769
+02. LAPFORMER::pms::shift_live::doff_per_lap_weight | doff per lap weight | shift live | RRF: 0.030331
+03. LAPFORMER::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.029211
+04. LAPFORMER::pms::shift_live::lap_weight_stops | lap weight stops | shift live | RRF: 0.016393
+05. LAPFORMER::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016393
+06. LAPFORMER::pms::shift_live::target_weight | target weight | shift live | RRF: 0.016129
+07. LAPFORMER::pms::shift_live::production_kgs | production | shift live | RRF: 0.016129
+08. LAPFORMER::pms::shift_live::avg_lapweight_kg | avg. lap weight (kg) | shift live | RRF: 0.015873
+09. LAPFORMER::pms::shift_live::lot_number | lot name | shift live | RRF: 0.015873
+10. LAPFORMER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.015625
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 9), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q35
+================================================================================
+
+User NL       : Which machines recorded high production but poor quality based on A%, U%, CVM%, and Thick Place/Hr in the Speed Frame department This Week?
+Normalized NL : Which machine recorded high production but poor quality based on A%, U%, CVM%, and Thick Place/Hr in the Speed Frame department This Week?
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 24, 'shift live': 24, 'doff': 11})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 48
+
+Hybrid Top 10 KPIs:
+01. SPEEDFRAME::pms::shift::run_time_minute | run time | shift | RRF: 0.016393
+02. SPEEDFRAME::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016393
+03. SPEEDFRAME::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.016129
+04. SPEEDFRAME::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.016129
+05. SPEEDFRAME::pms::shift::average_flyer_speed | avg. flyer speed | shift | RRF: 0.015873
+06. SPEEDFRAME::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.015873
+07. SPEEDFRAME::pms::shift_live::average_flyer_speed | avg. flyer speed | shift live | RRF: 0.015625
+08. SPEEDFRAME::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.015625
+09. SPEEDFRAME::pms::shift::hanks | shift hank | shift | RRF: 0.015385
+10. SPEEDFRAME::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015385
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 10, 1), end_date=datetime.date(2026, 10, 31), data_types=('shift',), explicit=True)
+
+================================================================================
+Q36
+================================================================================
+
+User NL       : Compare production, UKG, GPSS, and quality indicators in the Comber department between This Month and Last Month.
+Normalized NL : Compare production, UKG, GPSS, and quality indicators in the Comber department between This Month and Last Month.
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 33, 'shift live': 32, 'doff': 9})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 33
+
+Hybrid Top 10 KPIs:
+01. COMBER::pms::shift::tgt_ukg | target ukg | shift | RRF: 0.032522
+02. COMBER::pms::shift::ukg | ukg | shift | RRF: 0.032522
+03. COMBER::pms::shift::tgt_production_eff | target production efficiency | shift | RRF: 0.031258
+04. COMBER::pms::shift::tgt_production_kgs | target production | shift | RRF: 0.031010
+05. COMBER::pms::shift::production_eff | production efficiency | shift | RRF: 0.030550
+06. COMBER::pms::shift::tgt_production_eff_loss_percent | target production efficiency loss | shift | RRF: 0.029857
+07. COMBER::pms::shift::run_time_minute | run time | shift | RRF: 0.029418
+08. COMBER::pms::shift::hanks | shift hank | shift | RRF: 0.015873
+09. COMBER::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015152
+10. COMBER::pms::shift::production_kgs | production | shift | RRF: 0.014706
+Resolved Dept : ('DRAWFRAMEBREAKER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q37
+================================================================================
+
+User NL       : Which machines recorded high energy consumption, low production, and high idle time in the Draw Frame Breaker department during the Current Shift?
+Normalized NL : Which machine recorded high energy consumption, low production, and high idle time in the Draw Frame Breaker department during the Current Shift?
+Resolved Dept : ('DRAWFRAMEBREAKER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter()
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 0
+
+Hybrid Top 10 KPIs:
+No candidates found
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 1), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q38
+================================================================================
+
+User NL       : Show machine-wise average, minimum, and maximum current, voltage, frequency, and power factor in the Carding department This Month.
+Normalized NL : Show machine-wise average, minimum, and maximum current, voltage, frequency, and power factor in the Carding department This Month.
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 38, 'shift live': 38, 'doff': 8})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 76
+
+Hybrid Top 10 KPIs:
+01. CARDING::pms::shift::total_kwh | total kwh | shift | RRF: 0.031498
+02. CARDING::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.031010
+03. CARDING::pms::shift::power_fail_time_minute | powerfail time | shift | RRF: 0.030536
+04. CARDING::pms::shift::avg_canlength | avg can length | shift | RRF: 0.030366
+05. CARDING::pms::shift_live::power_fail_time_minute | powerfail time | shift live | RRF: 0.029851
+06. CARDING::pms::shift::avg_delivery_speed | avg. delivery speed | shift | RRF: 0.016393
+07. CARDING::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.016393
+08. CARDING::pms::shift_live::avg_delivery_speed | avg. delivery speed | shift live | RRF: 0.016129
+09. CARDING::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016129
+10. CARDING::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015152
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 9), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q39
+================================================================================
+
+User NL       : Which machine recorded the highest production and lowest waste percentage in the Ring Frame YBS department This Week?
+Normalized NL : Which machine recorded the highest production and lowest waste percentage in the Ring Frame YBS department This Week?
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 74, 'shift live': 74, 'doff': 47})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 148
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME_YBS::pms::shift::waste_percent | waste % | shift | RRF: 0.032522
+02. RINGFRAME_YBS::pms::shift_live::waste_percent | waste % | shift live | RRF: 0.032522
+03. RINGFRAME_YBS::pms::shift::total_ebhsh | eb/100sh | shift | RRF: 0.031498
+04. RINGFRAME_YBS::pms::shift_live::total_ebhsh | eb/100sh | shift live | RRF: 0.031498
+05. RINGFRAME_YBS::pms::shift::gpss | gpss | shift | RRF: 0.015385
+06. RINGFRAME_YBS::pms::shift_live::total_ebhsh_rhs | eb/100sh in rhs | shift live | RRF: 0.015385
+07. RINGFRAME_YBS::pms::shift_live::gpss | gpss | shift live | RRF: 0.015152
+08. RINGFRAME_YBS::pms::shift::total_ebhsh_rhs | eb/100sh in rhs | shift | RRF: 0.015152
+09. RINGFRAME_YBS::pms::shift::production_kgs | production | shift | RRF: 0.014925
+10. RINGFRAME_YBS::pms::shift_live::total_ebhsh_lhs | eb/100sh in lhs | shift live | RRF: 0.014925
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q40
+================================================================================
+
+User NL       : Compare production, total breaks, waste, energy consumption, and utilization in the Ring Frame department This Quarter across All Shifts.
+Normalized NL : Compare production, total breaks, waste, energy consumption, and utilization in the Ring Frame department This Quarter across All Shifts.
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 32, 'shift live': 32, 'doff': 15, 'faults': 1})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.031281
+02. RINGFRAME::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.031258
+03. RINGFRAME::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.031099
+04. RINGFRAME::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.030415
+05. RINGFRAME::pms::shift_live::eup | eup | shift live | RRF: 0.016393
+06. RINGFRAME::pms::shift_live::tgt_machine_uti | target machine utilization | shift live | RRF: 0.015873
+07. RINGFRAME::pms::shift_live::production_in_hanks | production (hanks) | shift live | RRF: 0.015625
+08. RINGFRAME::pms::shift_live::production_kgs | production | shift live | RRF: 0.015625
+09. RINGFRAME::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.015385
+10. RINGFRAME::pms::shift_live::act_production_kgs | actual production | shift live | RRF: 0.015152
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q41
+================================================================================
+
+User NL       : Show the daily production and power consumption trend in the Draw Frame Finisher department during a Particular Month.
+Normalized NL : Show the daily production and power consumption trend in the Draw Frame Finisher department during a Particular Month.
+Resolved Dept : ('DRAWFRAMEFINISHER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 25, 'shift live': 23, 'doff': 7})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 23
+
+Hybrid Top 10 KPIs:
+01. DRAWFRAMEFINISHER::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.032522
+02. DRAWFRAMEFINISHER::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.031498
+03. DRAWFRAMEFINISHER::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.031319
+04. DRAWFRAMEFINISHER::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.031010
+05. DRAWFRAMEFINISHER::pms::shift_live::power_fail_time_minute | powerfail time | shift live | RRF: 0.030090
+06. DRAWFRAMEFINISHER::pms::shift_live::production_kgs | production | shift live | RRF: 0.029437
+07. DRAWFRAMEFINISHER::pms::shift_live::hanks | shift hank | shift live | RRF: 0.016129
+08. DRAWFRAMEFINISHER::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.015873
+09. DRAWFRAMEFINISHER::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.015152
+10. DRAWFRAMEFINISHER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.014925
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q42
+================================================================================
+
+User NL       : Which machines recorded the highest UKG, GPSS, and production in the Comber department during the Last Shift?
+Normalized NL : Which machine recorded the highest UKG, GPSS, and production in the Comber department during the Last Shift?
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 33, 'shift live': 32, 'doff': 9})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. COMBER::pms::shift_live::ukg | ukg | shift live | RRF: 0.032522
+02. COMBER::pms::shift_live::tgt_ukg | target ukg | shift live | RRF: 0.032018
+03. COMBER::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.030331
+04. COMBER::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.029644
+05. COMBER::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016129
+06. COMBER::pms::shift_live::hanks | shift hank | shift live | RRF: 0.015873
+07. COMBER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.015873
+08. COMBER::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.015385
+09. COMBER::pms::shift_live::idle_time_minute | idle time | shift live | RRF: 0.015385
+10. COMBER::pms::shift_live::tgt_production_eff_loss_percent | target production efficiency loss | shift live | RRF: 0.015152
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('QMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 9), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q43
+================================================================================
+
+User NL       : Compare QMS quality indicators across Shift 1, Shift 2, and Shift 3 in the Carding department This Week.
+Normalized NL : Compare QMS quality indicators across Shift 1, Shift 2, and Shift 3 in the Carding department This Week.
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('QMS',)
+
+Data types in department + metric scope: Counter({'shift': 48, 'shift live': 44})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 92
+
+Hybrid Top 10 KPIs:
+01. CARDING::qms::shift::feed_1m_cv | feed 1m cv | shift | RRF: 0.016393
+02. CARDING::qms::shift_live::min_u_percent | min u | shift live | RRF: 0.016393
+03. CARDING::qms::shift_live::feed_1m_cv | feed 1m cv | shift live | RRF: 0.016129
+04. CARDING::qms::shift_live::max_delivery_cv_percent | max delivery cv | shift live | RRF: 0.016129
+05. CARDING::qms::shift_live::no_of_thick_places_up_to_20_percent | no of thick places up to 20% | shift live | RRF: 0.015873
+06. CARDING::qms::shift::no_of_thick_places_up_to_20_percent | no of thick places up to 20% | shift | RRF: 0.015625
+07. CARDING::qms::shift::no_of_thick_places_up_to_25_percent | no of thick places up to 25% | shift | RRF: 0.015385
+08. CARDING::qms::shift_live::no_of_thick_places_up_to_25_percent | no of thick places up to 25% | shift live | RRF: 0.015152
+09. CARDING::qms::shift::max_delivery_cv_percent | max delivery cv | shift | RRF: 0.014925
+10. CARDING::qms::shift_live::no_of_thick_places_up_to_15_percent | no of thick places up to 15% | shift live | RRF: 0.014706
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 11), end_date=datetime.date(2026, 11, 11), data_types=('shift_live',), explicit=True)
+
+================================================================================
+Q44
+================================================================================
+
+User NL       : Show machine-wise production, average RPM, UKG, GPSS, A%, U%, CVM%, and Thick Place/Hr in the Speed Frame department Today.
+Normalized NL : Show machine-wise production, average RPM, UKG, GPSS, A%, U%, CVM%, and Thick Place/Hr in the Speed Frame department Today.
+Resolved Dept : ('SPEEDFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 24, 'shift live': 24, 'doff': 11})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 24
+
+Hybrid Top 10 KPIs:
+01. SPEEDFRAME::pms::shift_live::ukg | ukg | shift live | RRF: 0.031754
+02. SPEEDFRAME::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.030536
+03. SPEEDFRAME::pms::shift_live::avg_doff_min | avg. doff time | shift live | RRF: 0.029437
+04. SPEEDFRAME::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.028778
+05. SPEEDFRAME::pms::shift_live::average_flyer_speed | avg. flyer speed | shift live | RRF: 0.016393
+06. SPEEDFRAME::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.016393
+07. SPEEDFRAME::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016129
+08. SPEEDFRAME::pms::shift_live::average_delivery | avg. delivery speed | shift live | RRF: 0.015873
+09. SPEEDFRAME::pms::shift_live::no_of_doffs | total doffs | shift live | RRF: 0.015873
+10. SPEEDFRAME::pms::shift_live::tgt_ukg | target ukg | shift live | RRF: 0.015625
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q45
+================================================================================
+
+User NL       : Which machines recorded an increase in production but a decrease in quality in the Comber department compared with the Previous Week?
+Normalized NL : Which machine recorded an increase in production but a decrease in quality in the Comber department compare with the Previous Week?
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 33, 'shift live': 32, 'doff': 9})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. COMBER::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.031514
+02. COMBER::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.031258
+03. COMBER::pms::shift_live::production_kgs | production | shift live | RRF: 0.031025
+04. COMBER::pms::shift_live::run_time_minute | run time | shift live | RRF: 0.030077
+05. COMBER::pms::shift_live::hanks | shift hank | shift live | RRF: 0.016393
+06. COMBER::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016393
+07. COMBER::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.016129
+08. COMBER::pms::shift_live::tgt_production_eff_loss_percent | target production efficiency loss | shift live | RRF: 0.015625
+09. COMBER::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.015625
+10. COMBER::pms::shift_live::current_length | current length | shift live | RRF: 0.014925
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 1), end_date=datetime.date(2026, 11, 11), data_types=('shift', 'shift_live'), explicit=True)
+
+================================================================================
+Q46
+================================================================================
+
+User NL       : Show the top ten machines with the highest energy consumption per Kg of production in the Carding department This Month.
+Normalized NL : Show the top ten machine with the highest energy consumption per Kg of production in the Carding department This Month.
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 38, 'shift live': 38, 'doff': 8})
+
+Data type matching checks:
+shift True
+shift live True
+doff False
+faults False
+
+Eligible documents: 76
+
+Hybrid Top 10 KPIs:
+01. CARDING::pms::shift::total_kwh | total kwh | shift | RRF: 0.031319
+02. CARDING::pms::shift_live::total_kwh | total kwh | shift live | RRF: 0.030622
+03. CARDING::pms::shift_live::production_kgs | production | shift live | RRF: 0.029631
+04. CARDING::pms::shift::production_kgs | production | shift | RRF: 0.029437
+05. CARDING::pms::shift::machine_eff | machine efficiency | shift | RRF: 0.016393
+06. CARDING::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016129
+07. CARDING::pms::shift::calc_waste_kg | calculated waste | shift | RRF: 0.015873
+08. CARDING::pms::shift::machine_uti | m/c utilization | shift | RRF: 0.015873
+09. CARDING::pms::shift::ukg_energy_monitoring | ukg energy monitoring | shift | RRF: 0.015625
+10. CARDING::pms::shift::production_eff | production efficiency | shift | RRF: 0.015625
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q47
+================================================================================
+
+User NL       : Which machines recorded the highest utilization and production target achievement in the Ring Frame department during the Current Shift?
+Normalized NL : Which machine recorded the highest utilization and production target achievement in the Ring Frame department during the Current Shift?
+Resolved Dept : ('RINGFRAME',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 32, 'shift live': 32, 'doff': 15, 'faults': 1})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 32
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME::pms::shift_live::tgt_production_eff | target production efficiency | shift live | RRF: 0.031746
+02. RINGFRAME::pms::shift_live::tgt_machine_uti | target machine utilization | shift live | RRF: 0.031545
+03. RINGFRAME::pms::shift_live::machine_uti | m/c utilization | shift live | RRF: 0.031514
+04. RINGFRAME::pms::shift_live::tgt_production_kgs | target production | shift live | RRF: 0.031054
+05. RINGFRAME::pms::shift_live::production_in_hanks | production (hanks) | shift live | RRF: 0.029911
+06. RINGFRAME::pms::shift_live::production_eff | production efficiency | shift live | RRF: 0.029670
+07. RINGFRAME::pms::shift_live::machine_eff | machine efficiency | shift live | RRF: 0.016393
+08. RINGFRAME::pms::shift_live::worked_spindle | worked spindles | shift live | RRF: 0.015625
+09. RINGFRAME::pms::shift_live::act_production_kgs | actual production | shift live | RRF: 0.015152
+10. RINGFRAME::pms::shift_live::tgt_ukg | target ukg | shift live | RRF: 0.014925
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 10, 1), end_date=datetime.date(2026, 10, 31), data_types=('shift',), explicit=True)
+
+================================================================================
+Q48
+================================================================================
+
+User NL       : Compare total production, energy consumption, waste, and machine utilization in the Ring Frame YBS department between Last Month and This Month.
+Normalized NL : Compare total production, energy consumption, waste, and machine utilization in the Ring Frame YBS department between Last Month and This Month.
+Resolved Dept : ('RINGFRAME_YBS',)
+Metric Scope  : ('PMS',)
+
+Data types in department + metric scope: Counter({'shift': 74, 'shift live': 74, 'doff': 47})
+
+Data type matching checks:
+shift True
+shift live False
+doff False
+faults False
+
+Eligible documents: 74
+
+Hybrid Top 10 KPIs:
+01. RINGFRAME_YBS::pms::shift::total_kwh | total kwh | shift | RRF: 0.032522
+02. RINGFRAME_YBS::pms::shift::total_ebhsh | eb/100sh | shift | RRF: 0.032266
+03. RINGFRAME_YBS::pms::shift::waste_percent | waste % | shift | RRF: 0.032002
+04. RINGFRAME_YBS::pms::shift::production_kgs | production | shift | RRF: 0.030769
+05. RINGFRAME_YBS::pms::shift::run_time_minute | run time | shift | RRF: 0.030077
+06. RINGFRAME_YBS::pms::shift::gpss | gpss | shift | RRF: 0.015625
+07. RINGFRAME_YBS::pms::shift::total_idle_percent | total idle % | shift | RRF: 0.015625
+08. RINGFRAME_YBS::pms::shift::total_idle | total idle spindles | shift | RRF: 0.015152
+09. RINGFRAME_YBS::pms::shift::spindle_efficiency | total spindle efficiency | shift | RRF: 0.014706
+10. RINGFRAME_YBS::pms::shift::idle_rhs_percent | idle % rhs | shift | RRF: 0.014493
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('CMS', 'QMS')
+Temporal Scope: TemporalScope(start_date=None, end_date=None, data_types=('shift_live',), explicit=False)
+
+================================================================================
+Q49
+================================================================================
+
+User NL       : Show a machine-wise performance report covering Production, Power, CMS, QMS, Breakage, Waste, and Utilization in the Comber department for a Particular Shift on a Particular Date.
+Normalized NL : Show a machine-wise performance report covering Production, Power, CMS, QMS, Breakage, Waste, and Utilization in the Comber department for a Particular Shift on a Particular Date.
+Resolved Dept : ('COMBER',)
+Metric Scope  : ('CMS', 'QMS')
+
+Data types in department + metric scope: Counter({'shift live': 50, 'shift': 25})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 50
+
+Hybrid Top 10 KPIs:
+01. COMBER::qms::shift_live::noil_percent | noil % | shift live | RRF: 0.032018
+02. COMBER::cms::shift_live::total_kwh | total kwh | shift live | RRF: 0.031319
+03. COMBER::cms::shift_live::total_active_power | total active power | shift live | RRF: 0.031258
+04. COMBER::cms::shift_live::total_kva | total kva | shift live | RRF: 0.016129
+05. COMBER::qms::shift_live::max_a_percent | max a% | shift live | RRF: 0.016129
+06. COMBER::cms::shift_live::total_kvar | total kvar | shift live | RRF: 0.015873
+07. COMBER::cms::shift_live::main_motor_power | main motor power | shift live | RRF: 0.015625
+08. COMBER::qms::shift_live::no_of_doffs | number of doffs | shift live | RRF: 0.015385
+09. COMBER::cms::shift_live::power_factor | power factor | shift live | RRF: 0.015152
+10. COMBER::cms::shift_live::shift_hour | shift hour | shift live | RRF: 0.015152
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('CMS', 'QMS')
+Temporal Scope: TemporalScope(start_date=datetime.date(2026, 11, 11), end_date=datetime.date(2026, 11, 11), data_types=('shift_live',), explicit=True)
+
+================================================================================
+Q50
+================================================================================
+
+User NL       : Generate a complete performance summary covering Production, Power, CMS, QMS, Breakage, Waste, Doffing, and Utilization in the Carding department Today across All Shifts.
+Normalized NL : Generate a complete performance summary covering Production, Power, CMS, QMS, Breakage, Waste, Doffing, and Utilization in the Carding department Today across All Shifts.
+Resolved Dept : ('CARDING',)
+Metric Scope  : ('CMS', 'QMS')
+
+Data types in department + metric scope: Counter({'shift live': 99, 'shift': 48})
+
+Data type matching checks:
+shift False
+shift live True
+doff False
+faults False
+
+Eligible documents: 99
+
+Hybrid Top 10 KPIs:
+01. CARDING::cms::shift_live::total_active_power | total active power | shift live | RRF: 0.029877
+02. CARDING::cms::shift_live::total_kva | total kva | shift live | RRF: 0.016393
+03. CARDING::cms::shift_live::total_kwh | total kwh | shift live | RRF: 0.016393
+04. CARDING::cms::shift_live::total_kvar | total kvar | shift live | RRF: 0.016129
+05. CARDING::qms::shift_live::lot_number | lot name | shift live | RRF: 0.016129
+06. CARDING::cms::shift_live::chute_motor_power | chute motor power | shift live | RRF: 0.015873
+07. CARDING::qms::shift_live::current_feed_weight_gm | feed weight g/m (setting) | shift live | RRF: 0.015873
+08. CARDING::cms::shift_live::coiler_motor_power | coiler motor power | shift live | RRF: 0.015625
+09. CARDING::qms::shift_live::feed_1m_cv | feed 1m cv | shift live | RRF: 0.015625
+10. CARDING::cms::shift_live::cylinder_motor_power | cylinder motor power | shift live | RRF: 0.015385
